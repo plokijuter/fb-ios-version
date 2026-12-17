@@ -1,0 +1,7 @@
+Package: ca.maison.fbiosversion
+Name: FBiOSVersion
+Version: 1.8
+Architecture: iphoneos-arm64
+Description: Annonce un iOS plus recent a Facebook seulement
+Maintainer: maison
+Section: Tweaks
